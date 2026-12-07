@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: https://images.unsplash.com; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фотостудия Uma Photospace, Бишкек</title>
+<meta name="description" content="Uma Photospace — фотостудия на ул. Шоокум, 88/1 в Бишкеке. Семейные и школьные съёмки, виньетки, портфолио, большая циклорама и тематические декорации. Круглосуточно по записи.">
+<meta property="og:title" content="Uma Photospace — фотостудия 24/7 в Бишкеке">
+<meta property="og:description" content="Семейные, школьные и новогодние съёмки, виньетки, портфолио и циклорама. Ул. Шоокум, 88/1. Круглосуточно по записи.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1758613655304-48776efb25d8?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23d4ff00' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d4ff00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a0a0a;
+  --paper:#ffffff;
+  --acid:#d4ff00;
+  --mute:#555555;
+  --line:#0a0a0a;
+  --soft:#f2f2f0;
+  --display:"Inter Tight",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --pad:clamp(16px,4vw,56px);
+  --max:1440px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--display);font-size:17px;line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--acid)}
+
+/* ---------- shutter intro ---------- */
+.shutter{display:none}
+.js .shutter{display:block;position:fixed;inset:0;z-index:300;pointer-events:none;transition:opacity .35s ease .05s}
+.shutter svg{width:100%;height:100%;display:block}
+.shutter .blade{transition:transform 1s cubic-bezier(.75,0,.2,1)}
+.shutter .ring{transition:opacity .4s ease}
+.shutter .s-cap{position:absolute;left:0;right:0;bottom:8vh;text-align:center;color:var(--acid);font-family:var(--mono);font-size:12px;letter-spacing:.3em;transition:opacity .3s}
+.shutter.open .ring,.shutter.open .s-cap{opacity:0}
+.shutter.open .b0{transform:rotate(25deg) translateY(-120px)}
+.shutter.open .b1{transform:rotate(85deg) translateY(-120px)}
+.shutter.open .b2{transform:rotate(145deg) translateY(-120px)}
+.shutter.open .b3{transform:rotate(205deg) translateY(-120px)}
+.shutter.open .b4{transform:rotate(265deg) translateY(-120px)}
+.shutter.open .b5{transform:rotate(325deg) translateY(-120px)}
+.shutter.gone{opacity:0}
+
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand-mark{width:40px;height:40px;background:var(--ink);display:grid;place-items:center}
+.brand-mark svg{width:26px;height:26px;transition:transform .8s var(--ease)}
+.brand:hover .brand-mark svg{transform:rotate(120deg)}
+.brand-txt{font-weight:900;font-size:19px;letter-spacing:-.03em;line-height:1;text-transform:uppercase}
+.brand-txt small{display:block;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.18em;margin-top:4px;color:var(--mute)}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;position:relative}
+.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:3px;background:var(--acid);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s;box-shadow:0 0 0 var(--ink)}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:none;box-shadow:0 0 0 var(--ink)}
+.btn-acid{background:var(--acid)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{box-shadow:5px 5px 0 var(--acid)}
+.btn svg{width:20px;height:20px;flex:none}
+.hdr .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;width:46px;height:46px;border:2px solid var(--ink);background:var(--paper);cursor:pointer;margin-left:auto;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:var(--ink);transition:transform .3s var(--ease),opacity .2s}
+.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:28px}
+.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{display:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;border-bottom:2px solid var(--line);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;padding-top:0;padding-bottom:0}
+.hero-l{padding:clamp(36px,6vw,88px) clamp(0px,3vw,48px) clamp(36px,5vw,72px) 0;display:flex;flex-direction:column;justify-content:center;border-right:2px solid var(--line);min-width:0}
+.tagrow{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:6px 12px;border:2px solid var(--ink);font-weight:600;font-size:14px;line-height:1.2;text-decoration:none;background:var(--paper)}
+.chip .stars{display:flex;gap:1px}
+.chip .stars svg{width:15px;height:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:#18b34a;box-shadow:0 0 0 0 rgba(24,179,74,.6);animation:pulse 2s infinite}
+.dot.off{background:#d22;animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(24,179,74,.55)}70%{box-shadow:0 0 0 10px rgba(24,179,74,0)}100%{box-shadow:0 0 0 0 rgba(24,179,74,0)}}
+.h1{font-weight:900;text-transform:uppercase;letter-spacing:-.055em;line-height:.86;font-size:clamp(44px,6.5vw,112px);margin:0 0 28px}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.h1 .ln>span{display:inline-block}
+.h1 .hl{background:var(--acid);padding:0 .08em;margin-left:-.04em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{font-size:clamp(17px,1.5vw,21px);max-width:34em;margin:0 0 30px;color:#222}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-r{position:relative;min-width:0;overflow:hidden;background:var(--ink)}
+.hero-r img{width:100%;height:100%;object-fit:cover;min-height:100%;transform:scale(1.08);transition:transform 2.2s var(--ease)}
+.vf{position:absolute;inset:18px;pointer-events:none;color:#fff;font-family:var(--mono);font-size:12px;letter-spacing:.08em}
+.vf i{position:absolute;width:28px;height:28px;border:2px solid var(--acid)}
+.vf i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0}
+.vf i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0}
+.vf i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0}
+.vf i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0}
+.vf .rec{position:absolute;top:8px;left:40px;display:flex;align-items:center;gap:8px;background:rgba(10,10,10,.55);padding:3px 8px}
+.vf .rec b{width:9px;height:9px;border-radius:50%;background:#ff3b30;animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.vf .exif{position:absolute;bottom:8px;left:40px;right:40px;display:flex;justify-content:space-between;background:rgba(10,10,10,.55);padding:3px 8px}
+.vf .focus{position:absolute;left:50%;top:44%;width:74px;height:74px;margin:-37px 0 0 -37px;border:1.5px solid rgba(212,255,0,.9);animation:focus 3.4s var(--ease) infinite}
+.vf .focus::before,.vf .focus::after{content:"";position:absolute;background:rgba(212,255,0,.9)}
+.vf .focus::before{left:50%;top:-8px;width:1.5px;height:12px}
+.vf .focus::after{top:50%;left:-8px;height:1.5px;width:12px}
+@keyframes focus{0%,100%{transform:scale(1.25);opacity:.2}30%,70%{transform:scale(1);opacity:1}}
+.big247{position:absolute;right:-.06em;bottom:-.2em;font-weight:900;font-size:clamp(120px,22vw,360px);line-height:1;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--acid);pointer-events:none;opacity:.95}
+/* hero entrance */
+.js .h1 .ln>span{transform:translateY(105%)}
+.js .hero .tagrow,.js .hero .lead,.js .hero .cta{opacity:0;transform:translateY(22px)}
+.ready .h1 .ln>span{transform:none;transition:transform 1s var(--ease)}
+.ready .h1 .ln:nth-child(2)>span{transition-delay:.08s}
+.ready .h1 .ln:nth-child(3)>span{transition-delay:.16s}
+.ready .hero .tagrow,.ready .hero .lead,.ready .hero .cta{opacity:1;transform:none;transition:opacity .8s ease,transform .8s var(--ease)}
+.ready .hero .tagrow{transition-delay:.3s}.ready .hero .lead{transition-delay:.4s}.ready .hero .cta{transition-delay:.5s}
+.ready .hero-r img{transform:scale(1)}
+
+/* ---------- marquee ---------- */
+.mq{background:var(--acid);border-bottom:2px solid var(--line);overflow:hidden;white-space:nowrap}
+.mq-t{display:inline-flex;animation:mq 32s linear infinite;will-change:transform}
+.mq-t span{font-weight:900;text-transform:uppercase;font-size:clamp(28px,4.4vw,64px);letter-spacing:-.04em;padding:10px 0;display:inline-flex;align-items:center}
+.mq-t span::after{content:"";display:inline-block;width:.42em;height:.42em;margin:0 .5em;border:.09em solid var(--ink);border-radius:50%}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.sec{padding:clamp(64px,9vw,128px) 0;border-bottom:2px solid var(--line)}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:24px 48px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
+.kick::before{content:"";width:28px;height:2px;background:var(--ink)}
+.h2{font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.9;font-size:clamp(38px,6.4vw,104px);margin:0}
+.sec-h p{margin:0;color:#222;font-size:18px;max-width:30em}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,36px)}
+.card{border:2px solid var(--ink);background:var(--paper);display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)}
+.svc .card:nth-child(3n+2){margin-top:72px}
+.svc .card:nth-child(3n+3){margin-top:144px}
+.card-img{position:relative;overflow:hidden;aspect-ratio:4/5;border-bottom:2px solid var(--ink);background:#ddd}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-no{position:absolute;top:0;left:0;background:var(--acid);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:6px 10px;font-family:var(--mono);font-weight:600;font-size:13px}
+.card-b{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 8px;font-weight:800;font-size:clamp(22px,2vw,28px);line-height:1.05;letter-spacing:-.03em;text-transform:uppercase}
+.card p{margin:0 0 18px;color:#2a2a2a;font-size:16px;flex:1}
+.card .btn{align-self:flex-start;min-height:46px;font-size:15px;padding:0 18px}
+.card .btn svg{transition:transform .3s var(--ease)}
+.card .btn:hover svg{transform:translateX(4px)}
+
+/* gallery */
+.gal{columns:4 260px;column-gap:16px}
+.g-it{break-inside:avoid;margin:0 0 16px;position:relative;overflow:hidden;border:2px solid var(--ink);background:#ddd}
+.g-it img{width:100%;transition:transform 1s var(--ease),filter .6s}
+.g-it:hover img{transform:scale(1.08)}
+.g-it figcaption{position:absolute;left:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);border-right:2px solid var(--ink);padding:4px 10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.gal-note{margin:18px 0 0;color:var(--mute);font-size:14px}
+
+/* cursor label */
+.cur{position:fixed;left:0;top:0;z-index:250;pointer-events:none;display:none}
+.cur-in{transform:translate(-50%,-50%) scale(0);transition:transform .25s var(--ease);background:var(--acid);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:10px 16px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.cur.on .cur-in{transform:translate(-50%,-50%) scale(1)}
+@media (hover:hover) and (pointer:fine){.cur{display:block}[data-cursor]{cursor:none}[data-cursor] a,[data-cursor] button{cursor:pointer}}
+
+/* why + about */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink)}
+.why-i{padding:28px 24px 30px;border-right:2px solid var(--ink);transition:background .3s}
+.why-i:last-child{border-right:0}
+.why-i:hover{background:var(--acid)}
+.why-i svg{width:48px;height:48px;margin-bottom:22px}
+.why-i h3{margin:0 0 8px;font-size:21px;line-height:1.1;font-weight:800;letter-spacing:-.02em;text-transform:uppercase}
+.why-i p{margin:0;font-size:16px;color:#2a2a2a}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin-top:clamp(40px,6vw,80px);border:2px solid var(--ink)}
+.about-img{position:relative;overflow:hidden;border-right:2px solid var(--ink);min-height:380px;background:#ddd}
+.about-img img{position:absolute;inset:0;width:100%;height:118%;object-fit:cover;will-change:transform}
+.about-t{padding:clamp(24px,4vw,56px)}
+.about-t h3{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.95;font-size:clamp(30px,3.6vw,54px);margin:0 0 20px}
+.about-t p{margin:0 0 16px;font-size:18px}
+.quotes{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.quotes li{border:2px solid var(--ink);padding:6px 12px;font-weight:600;font-size:15px}
+.quotes li:nth-child(odd){background:var(--acid)}
+
+/* numbers */
+.nums{background:var(--ink);color:#fff;border-bottom:2px solid var(--line)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.num{padding:clamp(32px,5vw,64px) clamp(12px,2vw,28px);border-right:1px solid #333}
+.num:last-child{border-right:0}
+.num b{display:block;font-weight:900;font-size:clamp(52px,7.5vw,128px);line-height:.9;letter-spacing:-.06em;color:var(--acid)}
+.num>span{display:block;margin-top:12px;font-size:16px;color:#e6e6e6}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--ink);counter-reset:s}
+.step{padding:28px 26px 32px;border-right:2px solid var(--ink);position:relative}
+.step:last-child{border-right:0}
+.step-n{font-weight:900;font-size:clamp(64px,7vw,110px);line-height:.85;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--ink);margin-bottom:22px;transition:color .4s}
+.step:hover .step-n{color:var(--acid)}
+.step h3{margin:0 0 8px;font-size:22px;line-height:1.1;text-transform:uppercase;letter-spacing:-.02em;font-weight:800}
+.step p{margin:0;color:#2a2a2a;font-size:16px}
+.step .bar{position:absolute;left:0;top:0;height:6px;width:100%;background:var(--acid);transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease)}
+.step.in .bar{transform:scaleX(1)}
+.step:nth-child(2) .bar{transition-delay:.25s}.step:nth-child(3) .bar{transition-delay:.5s}
+
+/* brief builder */
+.bb{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:clamp(24px,4vw,64px);align-items:start}
+.bb-steps{display:grid;gap:clamp(32px,4vw,52px);min-width:0}
+.bb-g{min-width:0}
+.bb-lg{display:flex;align-items:flex-end;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:16px}
+.bb-n{font-weight:900;font-size:clamp(48px,5vw,80px);line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:2px var(--ink);flex:none;transition:color .4s}
+.bb-g.done .bb-n{color:var(--acid)}
+.bb-lg h3{margin:0;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1;font-size:clamp(22px,2.4vw,34px);flex:1;min-width:0}
+.bb-st{color:var(--mute);font-size:12px;text-align:right;flex:none;max-width:40%}
+.bb-g.done .bb-st{color:var(--ink)}
+.bb-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bb-t{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:clamp(118px,11vw,156px);padding:14px 16px 16px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);text-align:left;cursor:pointer;border-radius:0;transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s}
+.bb-t:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--ink)}
+.bb-t:active{transform:none;box-shadow:none}
+.bb-t-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%}
+.bb-t-top .mono{font-size:12px;color:var(--mute)}
+.bb-t svg{width:34px;height:34px;flex:none}
+.bb-t b{display:block;font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.92;font-size:clamp(19px,2.3vw,34px);overflow-wrap:anywhere;hyphens:auto}
+.bb-t[aria-pressed="true"]{background:var(--acid);box-shadow:5px 5px 0 var(--ink);transform:translate(-3px,-3px)}
+.bb-t[aria-pressed="true"] .bb-t-top .mono{color:var(--ink)}
+.bb-t[aria-pressed="true"] .bb-t-top .mono::after{content:" · в кадре"}
+.bb-g.done .bb-t[aria-pressed="false"]{color:#6a6a6a;border-color:#9a9a9a}
+.bb-g.done .bb-t[aria-pressed="false"]:hover{color:var(--ink);border-color:var(--ink)}
+.sheet{position:sticky;top:calc(var(--hh,68px) + 20px);background:var(--ink);color:#fff;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--acid);padding:18px 18px 20px;min-width:0}
+.sheet-top{display:flex;justify-content:space-between;gap:10px;color:var(--acid);font-size:12px;padding-bottom:12px;border-bottom:1px solid #333}
+.strip{list-style:none;margin:14px 0 0;padding:0 22px;position:relative;display:grid;gap:10px}
+.strip::before,.strip::after{content:"";position:absolute;top:0;bottom:0;width:10px;background:repeating-linear-gradient(to bottom,transparent 0 6px,#fff 6px 14px,transparent 14px 20px);opacity:.85}
+.strip::before{left:4px}.strip::after{right:4px}
+.fr{position:relative;min-height:96px;border:1.5px dashed #4a4a4a;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:10px;padding:26px 12px 12px;overflow:hidden}
+.fr-no{position:absolute;top:6px;left:10px;font-size:11px;color:#9a9a9a}
+.fr-k{position:absolute;top:6px;right:10px;font-size:11px;color:#9a9a9a}
+.fr-v{font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;font-size:clamp(18px,1.6vw,24px);color:#6a6a6a;overflow-wrap:anywhere}
+.fr-ic{width:40px;height:40px;display:grid;place-items:center}
+.fr-ic svg{width:40px;height:40px}
+.fr.on{border:2px solid var(--paper);background:var(--paper);color:var(--ink)}
+.fr.on .fr-no{background:var(--acid);color:var(--ink);padding:0 5px;left:0;top:0;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.fr.on .fr-k{color:var(--mute)}
+.fr.on .fr-v{color:var(--ink)}
+.fr.shot .fr-v,.fr.shot .fr-ic{animation:expose .6s var(--ease)}
+@keyframes expose{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.sheet-out{margin-top:16px;padding-top:14px;border-top:1px solid #333}
+.sheet-out .mono{display:block;font-size:11px;color:#9a9a9a;margin-bottom:6px}
+.sheet-out b{display:block;font-weight:800;font-size:20px;line-height:1.15;letter-spacing:-.01em}
+.sheet-out p{margin:6px 0 0;font-size:15px;color:#d6d6d6}
+.sheet-msg{margin:12px 0 0;min-height:1.4em;font-size:14px;color:var(--acid)}
+.sheet .btn{width:100%;margin-top:12px}
+.sheet .btn:hover{box-shadow:5px 5px 0 var(--paper)}
+.sheet-reset{display:block;width:100%;min-height:44px;margin-top:8px;background:none;border:0;color:#cfcfcf;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.sheet-reset:hover{color:var(--acid)}
+.sheet :focus-visible{outline-color:var(--acid);box-shadow:0 0 0 6px var(--ink)}
+@media (max-width:960px){
+  .bb{grid-template-columns:1fr}
+  .sheet{position:relative;top:auto}
+}
+@media (max-width:600px){
+  .bb-tiles{gap:10px}
+  .bb-t{padding:12px 12px 14px;min-height:112px}
+  .bb-t svg{width:28px;height:28px}
+  .bb-t-top .mono{font-size:11px}
+  .bb-t[aria-pressed="true"] .bb-t-top .mono::after{content:" · да"}
+  .bb-lg{gap:12px}
+  .sheet{box-shadow:6px 6px 0 var(--acid);padding:16px 14px 18px}
+}
+
+/* booking */
+.book{background:var(--soft)}
+.book-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
+.book-side p{font-size:18px;margin:20px 0}
+@media (min-width:861px){.book .h2,.faq .h2{font-size:clamp(36px,4vw,60px)}}
+.book-side ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.book-side li{display:flex;gap:12px;align-items:center;font-weight:600}
+.book-side li svg{width:22px;height:22px;flex:none}
+form{background:var(--paper);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:clamp(20px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f.full{grid-column:1/-1}
+.f label{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.f input,.f select,.f textarea{width:100%;min-height:52px;border:2px solid var(--ink);background:var(--paper);padding:12px 14px;font-size:17px;border-radius:0;-webkit-appearance:none;appearance:none;transition:box-shadow .2s,background .2s}
+.f select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230a0a0a' stroke-width='2.4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.f textarea{min-height:110px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;box-shadow:4px 4px 0 var(--acid),4px 4px 0 2px var(--ink)}
+.f.flash select{background-color:var(--acid);transition:background-color .1s}
+form .btn{grid-column:1/-1;width:100%;min-height:58px;font-size:17px}
+.f-note{grid-column:1/-1;margin:0;font-size:14px;color:var(--mute)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+.faq-l{border-top:2px solid var(--ink)}
+details{border-bottom:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-weight:800;font-size:clamp(18px,1.6vw,22px);line-height:1.2;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:36px;height:36px;border:2px solid var(--ink);position:relative;transition:transform .35s var(--ease),background .2s}
+summary i::before,summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--ink)}
+summary i::after{transform:rotate(90deg)}
+details[open] summary i{transform:rotate(45deg);background:var(--acid)}
+details p{margin:0 0 22px;max-width:44em;font-size:17px;color:#222}
+
+/* contacts */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:2px solid var(--ink)}
+.ct-l{padding:clamp(22px,3.5vw,48px);border-right:2px solid var(--ink)}
+.ct-row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid #d0d0d0;align-items:baseline}
+.ct-row:first-child{padding-top:0}
+.ct-row .mono{color:var(--mute);font-size:12px}
+.ct-row a,.ct-row span{font-weight:700;font-size:18px;text-decoration:none;overflow-wrap:anywhere}
+.ct-row a:hover{background:var(--acid)}
+.hours{width:100%;border-collapse:collapse;margin-top:24px}
+.hours td{padding:8px 10px;border-bottom:1px solid #d0d0d0;font-size:16px}
+.hours td:last-child{text-align:right;font-family:var(--mono);font-size:14px}
+.hours tr.today td{background:var(--acid);font-weight:700;border-bottom-color:var(--ink)}
+.ct-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.map{position:relative;min-height:440px;background:#e6e6e6}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
+
+/* footer */
+.ftr{background:var(--ink);color:#fff;padding:clamp(48px,6vw,80px) 0 28px}
+.ftr-big{font-weight:900;text-transform:uppercase;letter-spacing:-.06em;line-height:.85;font-size:clamp(52px,12vw,210px);margin:0 0 36px;color:#fff}
+.ftr-big span{color:var(--acid)}
+.ftr-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-top:1px solid #333;padding-top:28px}
+.ftr-g p{margin:0 0 6px;color:#d6d6d6;font-size:15px}
+.ftr-g a{color:#fff;text-decoration:none}
+.ftr-g a:hover{color:var(--acid)}
+.ftr-b{margin-top:32px;padding-top:18px;border-top:1px solid #333;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:#cfcfcf}
+.ftr-b b{color:var(--acid)}
+
+/* floating wa */
+.fwa{position:fixed;right:18px;bottom:18px;z-index:90;width:60px;height:60px;border-radius:50%;background:#25d366;border:2px solid var(--ink);display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink);transition:transform .35s var(--ease),opacity .35s}
+.fwa svg{width:30px;height:30px}
+.fwa:hover{transform:translate(-2px,-2px) rotate(-8deg)}
+.fwa.hide{opacity:0;transform:translateY(24px) scale(.8);pointer-events:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .svc .card.rv:nth-child(3n+2){transition-delay:.1s}
+.js .svc .card.rv:nth-child(3n+3){transition-delay:.2s}
+.js .g-it.rv{transform:translateY(40px) scale(.97)}
+.js .g-it.rv.in{transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .nav{display:none}
+  .hdr .hdr-cta{display:none}
+  .burger{display:block}
+  .mnav{display:block;position:fixed;left:0;right:0;top:var(--hh,68px);bottom:0;background:var(--paper);z-index:99;padding:20px var(--pad) 40px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s,transform .3s var(--ease),visibility 0s .3s;overflow:auto}
+  .menu-open .mnav{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s var(--ease)}
+  .mnav a{display:flex;justify-content:space-between;align-items:center;min-height:60px;border-bottom:2px solid var(--ink);font-weight:900;font-size:30px;letter-spacing:-.03em;text-transform:uppercase;text-decoration:none}
+  .mnav a span{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em}
+  .mnav .btn{margin-top:24px;width:100%;font-size:17px;border-bottom:2px solid var(--ink);text-transform:none;letter-spacing:0}
+  .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .svc .card:nth-child(3n+2),.svc .card:nth-child(3n+3){margin-top:0}
+  .svc .card:nth-child(even){margin-top:56px}
+  .why{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why-i:nth-child(2){border-right:0}
+  .why-i:nth-child(-n+2){border-bottom:2px solid var(--ink)}
+}
+@media (max-width:860px){
+  body{font-size:16px}
+  .hero .wrap{grid-template-columns:1fr;padding:0}
+  .hero-l{border-right:0;padding:32px var(--pad) 36px}
+  .hero-r{height:clamp(360px,110vw,560px);border-top:2px solid var(--line)}
+  .sec-h{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .about-img{border-right:0;border-bottom:2px solid var(--ink);min-height:300px;height:72vw;max-height:460px}
+  .nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .num:nth-child(2){border-right:0}
+  .num:nth-child(-n+2){border-bottom:1px solid #333}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:2px solid var(--ink)}
+  .step:last-child{border-bottom:0}
+  .book-g{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}
+  .ct{grid-template-columns:1fr}
+  .ct-l{border-right:0;border-bottom:2px solid var(--ink)}
+  .map{min-height:320px}
+  .ftr-g{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .hdr .wrap{height:62px}
+  .brand-txt{font-size:16px}
+  .brand-mark{width:36px;height:36px}
+  .svc{grid-template-columns:1fr}
+  .svc .card:nth-child(even){margin-top:0}
+  .card-img{aspect-ratio:5/4}
+  .gal{columns:2;column-gap:10px}
+  .g-it{margin-bottom:10px}
+  .g-it figcaption{font-size:10px;padding:3px 6px}
+  .why{grid-template-columns:1fr}
+  .why-i{border-right:0!important;border-bottom:2px solid var(--ink)}
+  .why-i:last-child{border-bottom:0}
+  form{grid-template-columns:1fr;box-shadow:6px 6px 0 var(--ink);padding:20px 16px}
+  .cta .btn{width:100%}
+  .ct-row{grid-template-columns:1fr;gap:2px}
+  .vf{inset:12px}
+  .vf .exif{font-size:10px;left:36px;right:36px}
+  .num b{font-size:clamp(46px,15vw,64px)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .shutter{display:none}
+  .js .rv,.js .h1 .ln>span,.js .hero .tagrow,.js .hero .lead,.js .hero .cta{opacity:1!important;transform:none!important}
+  .hero-r img{transform:none}
+  .cur{display:none!important}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="canonical" href="https://yusuf4ikkk.github.io/demo-uma-photospace/">
+<meta property="og:url" content="https://yusuf4ikkk.github.io/demo-uma-photospace/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Uma Photospace">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="KG-GB"><meta name="geo.placename" content="Бишкек"><meta name="geo.position" content="42.849929;74.63496"><meta name="ICBM" content="42.849929, 74.63496">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Uma Photospace","url":"https://yusuf4ikkk.github.io/demo-uma-photospace/","description":"Uma Photospace — фотостудия на ул. Шоокум, 88/1 в Бишкеке. Семейные и школьные съёмки, виньетки, портфолио, большая циклорама и тематические декорации. Круглосуточно по записи.","image":"https://images.unsplash.com/photo-1758613655304-48776efb25d8?auto=format&fit=crop&w=1200&h=630&q=75","telephone":"+996776123451","address":{"@type":"PostalAddress","streetAddress":"ул. Шоокум, 88/1 (2 этаж)","addressLocality":"Бишкек","addressCountry":"KG"},"geo":{"@type":"GeoCoordinates","latitude":42.849929,"longitude":74.63496},"hasMap":"https://www.google.com/maps/search/?api=1&query=42.849929,74.63496","areaServed":"Бишкек","sameAs":["https://www.instagram.com/uma_photospace/"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"239","bestRating":"5"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}]}</script>
+</head>
+<body>
+
+<div class="shutter" id="shutter" aria-hidden="true">
+  <svg viewBox="-50 -50 100 100" preserveAspectRatio="xMidYMid slice">
+    <g fill="#0a0a0a" stroke="#2b2b2b" stroke-width=".5">
+      <polygon class="blade b0" points="-8,6 -70,-110 70,-110 10,4"/>
+      <polygon class="blade b1" points="-8,6 -70,-110 70,-110 10,4" transform="rotate(60)" style="transform:rotate(60deg)"/>
+      <polygon class="blade b2" points="-8,6 -70,-110 70,-110 10,4" style="transform:rotate(120deg)"/>
+      <polygon class="blade b3" points="-8,6 -70,-110 70,-110 10,4" style="transform:rotate(180deg)"/>
+      <polygon class="blade b4" points="-8,6 -70,-110 70,-110 10,4" style="transform:rotate(240deg)"/>
+      <polygon class="blade b5" points="-8,6 -70,-110 70,-110 10,4" style="transform:rotate(300deg)"/>
+    </g>
+    <circle class="ring" cx="0" cy="0" r="14" fill="none" stroke="#d4ff00" stroke-width=".8"/>
+    <circle class="ring" cx="0" cy="0" r="1.6" fill="#d4ff00"/>
+  </svg>
+  <div class="s-cap">UMA PHOTOSPACE · 24/7</div>
+</div>
+
+
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Uma Photospace — наверх">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#d4ff00" stroke-width="2.4"><circle cx="16" cy="16" r="12"/><path d="M16 4l5 10M28 16l-11 1M22 26l-6-9M10 26l5-10M4 16l12-1M10 6l6 9"/></g></svg></span>
+      <span class="brand-txt">Uma Photospace<small>фотостудия · бишкек</small></span>
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#services">Съёмки</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#studio">Студия</a>
+      <a href="#steps">Как записаться</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn-acid hdr-cta" href="#book">Забронировать</a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Мобильное меню">
+  <a href="#services">Съёмки <span>01</span></a>
+  <a href="#gallery">Галерея <span>02</span></a>
+  <a href="#studio">Студия <span>03</span></a>
+  <a href="#steps">Как записаться <span>04</span></a>
+  <a href="#faq">Вопросы <span>05</span></a>
+  <a href="#contacts">Контакты <span>06</span></a>
+  <a class="btn btn-acid" href="#book">Забронировать съёмку</a>
+</nav>
+
+<main id="top">
+<section class="hero" aria-label="Главный экран">
+  <div class="wrap">
+    <div class="hero-l">
+      <div class="tagrow">
+        <a class="chip" href="https://2gis.kg/bishkek/firm/70000001036507239" target="_blank" rel="noopener">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z" fill="#0a0a0a"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z" fill="#0a0a0a"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z" fill="#0a0a0a"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z" fill="#0a0a0a"/></svg><svg viewBox="0 0 20 20"><defs><linearGradient id="hs"><stop offset="80%" stop-color="#0a0a0a"/><stop offset="80%" stop-color="#c9c9c9"/></linearGradient></defs><path d="M10 1.5l2.6 5.5 6 .7-4.5 4.1 1.2 5.9L10 14.8l-5.3 2.9 1.2-5.9L1.4 7.7l6-.7z" fill="url(#hs)"/></svg>
+          </span>
+          4,8 · 239 оценок в&nbsp;2GIS
+        </a>
+        <span class="chip"><span class="dot" id="stDot"></span><span id="stTxt">Открыто круглосуточно · по&nbsp;записи</span></span>
+      </div>
+      <h1 class="h1"><span class="ln"><span>Фотостудия,</span></span><span class="ln"><span>которая</span></span><span class="ln"><span class="hl">не&nbsp;спит</span></span></h1>
+      <p class="lead">Семейные и&nbsp;школьные съёмки, виньетки, портфолио, большая циклорама и&nbsp;тематические декорации. Ул. Шоокум, 88/1 — работаем 24/7 по&nbsp;предварительной записи.</p>
+      <div class="cta">
+        <a class="btn btn-ink" href="#book">Забронировать съёмку <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></a>
+        <a class="btn" href="https://wa.me/996776123451" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Написать в&nbsp;WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-r" data-cursor="Кадр 01">
+      <img src="https://images.unsplash.com/photo-1758613655304-48776efb25d8?auto=format&fit=crop&w=1100&h=1300&q=75" width="1100" height="1300" alt="Фотограф снимает девушку в светлой студии на белом фоне" fetchpriority="high">
+      <div class="vf" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+        <span class="rec"><b></b>REC · 24/7</span>
+        <span class="focus"></span>
+        <span class="exif"><span>ISO 100</span><span>1/160</span><span>f/5.6</span></span>
+      </div>
+      <div class="big247" aria-hidden="true">24/7</div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true">
+  <div class="mq-t">
+    <span>Семья</span><span>Виньетки</span><span>Класс</span><span>Портфолио</span><span>Циклорама</span><span>Новый год</span><span>24/7</span>
+    <span>Семья</span><span>Виньетки</span><span>Класс</span><span>Портфолио</span><span>Циклорама</span><span>Новый год</span><span>24/7</span>
+  </div>
+</div>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">01 / Съёмки</div>
+        <h2 class="h2 rv">Что снимаем</h2>
+      </div>
+      <p class="rv">Шесть форматов — от&nbsp;маленькой семьи до&nbsp;целого класса. Выберите свой, и&nbsp;он&nbsp;сразу подставится в&nbsp;заявку.</p>
+    </div>
+    <div class="svc">
+      <article class="card rv" data-cursor="Семья">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1760328249117-18488466e34c?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Семья из пяти человек позирует на тёмном студийном фоне"><span class="card-no">01/06</span></div>
+        <div class="card-b">
+          <h3>Семейные фотосессии</h3>
+          <p>Все вместе в&nbsp;одном кадре: родители, дети, бабушки и&nbsp;дедушки. Места хватит на&nbsp;большую семью.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Семейная фотосессия">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+      <article class="card rv" data-cursor="Класс">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1719408937898-e15b8638e1d8?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Группа выпускников в мантиях позирует для общего фото"><span class="card-no">02/06</span></div>
+        <div class="card-b">
+          <h3>Школьные и&nbsp;групповые</h3>
+          <p>Классы, команды, коллективы. Просторный зал, в&nbsp;котором большая компания не&nbsp;толпится у&nbsp;стены.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Школьная / групповая фотосессия">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+      <article class="card rv" data-cursor="Виньетки">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1566055390950-e8334302c8cb?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Четыре выпускницы в академических шапочках улыбаются в кадр"><span class="card-no">03/06</span></div>
+        <div class="card-b">
+          <h3>Виньетки</h3>
+          <p>Выпускные портреты для&nbsp;альбома: ровный свет, аккуратный фон, каждый ученик — в&nbsp;лучшем виде.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Виньетки">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+      <article class="card rv" data-cursor="Портфолио">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1715541448446-3369e1cc0ee9?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Девушка в чёрном позирует в динамичной позе на светлом фоне"><span class="card-no">04/06</span></div>
+        <div class="card-b">
+          <h3>Портфолио</h3>
+          <p>Для моделей, актёров, артистов и&nbsp;соцсетей. Чистый фон и&nbsp;студийный свет, которые работают на&nbsp;вас.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Портфолио-съёмка">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+      <article class="card rv" data-cursor="Циклорама">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Белая студийная циклорама с софтбоксами и осветительными приборами"><span class="card-no">05/06</span></div>
+        <div class="card-b">
+          <h3>Съёмка на&nbsp;циклораме</h3>
+          <p>Большая белая циклорама без&nbsp;углов и&nbsp;швов — для&nbsp;полного роста, движения, групп и&nbsp;каталожных кадров.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Съёмка на циклораме">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+      <article class="card rv" data-cursor="Новый год">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1671221767300-832c88035600?auto=format&fit=crop&w=760&h=950&q=75" width="760" height="950" loading="lazy" alt="Семья с дочкой среди новогодних ёлок и гирлянд"><span class="card-no">06/06</span></div>
+        <div class="card-b">
+          <h3>Тематические фотозоны</h3>
+          <p>Декорации под&nbsp;настроение и&nbsp;сезон, в&nbsp;том числе новогодние. Праздничный кадр без&nbsp;ёлки в&nbsp;своей гостиной.</p>
+          <button class="btn btn-acid pick" type="button" data-svc="Тематическая фотозона / Новый год">Выбрать <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">02 / Галерея</div>
+        <h2 class="h2 rv">Настроение кадра</h2>
+      </div>
+      <p class="rv">Семья, портрет, праздник, свет. Так может выглядеть ваша съёмка — а&nbsp;настоящие работы студии смотрите в&nbsp;<a href="https://instagram.com/uma_photospace" target="_blank" rel="noopener">Instagram @uma_photospace</a>.</p>
+    </div>
+    <div class="gal">
+      <figure class="g-it rv" data-cursor="Семья"><img src="https://images.unsplash.com/photo-1763013259233-7437b524ce1b?auto=format&fit=crop&w=600&h=760&q=75" width="600" height="760" loading="lazy" alt="Родители с двумя малышами на светлом студийном фоне"><figcaption>Семья</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Портрет"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&h=820&q=75" width="600" height="820" loading="lazy" alt="Студийный портрет девушки со светлыми волосами"><figcaption>Портрет</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Ч/Б"><img src="https://images.unsplash.com/photo-1768657891755-8dbf6de5f2f5?auto=format&fit=crop&w=600&h=600&q=75" width="600" height="600" loading="lazy" alt="Чёрно-белое фото: старший брат держит малыша"><figcaption>Ч/Б</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Новый год"><img src="https://images.unsplash.com/photo-1671923856673-8355dc4a636a?auto=format&fit=crop&w=600&h=760&q=75" width="600" height="760" loading="lazy" alt="Родители целуют малыша на фоне новогодней ёлки"><figcaption>Новый год</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Подруги"><img src="https://images.unsplash.com/photo-1772723246504-698d53af365f?auto=format&fit=crop&w=600&h=640&q=75" width="600" height="640" loading="lazy" alt="Три улыбающиеся женщины на красном фоне"><figcaption>Подруги</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Бэкстейдж"><img src="https://images.unsplash.com/photo-1758613653823-5baa7dd8073e?auto=format&fit=crop&w=600&h=780&q=75" width="600" height="780" loading="lazy" alt="Визажист готовит модель к съёмке в студии"><figcaption>Бэкстейдж</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Ч/Б"><img src="https://images.unsplash.com/photo-1791806879855-c74030441705?auto=format&fit=crop&w=600&h=600&q=75" width="600" height="600" loading="lazy" alt="Чёрно-белый портрет семьи из четырёх человек"><figcaption>Семья · Ч/Б</figcaption></figure>
+      <figure class="g-it rv" data-cursor="Зал"><img src="https://images.unsplash.com/photo-1586232702178-f044c5f4d4b7?auto=format&fit=crop&w=600&h=720&q=75" width="600" height="720" loading="lazy" alt="Белый зал с барным стулом, пальмами и студийным светом"><figcaption>Белый зал</figcaption></figure>
+    </div>
+    <p class="gal-note mono">Иллюстрации для демо: Unsplash</p>
+  </div>
+</section>
+
+<section class="sec" id="studio">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">03 / Студия</div>
+        <h2 class="h2 rv">Почему здесь</h2>
+      </div>
+      <p class="rv">Свет, пространство и&nbsp;время — три вещи, от&nbsp;которых зависит кадр. Здесь есть все три.</p>
+    </div>
+    <div class="why">
+      <div class="why-i rv">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24 12v12l8 5"/><path d="M24 2v4M24 42v4M2 24h4M42 24h4"/></svg>
+        <h3>Круглосуточно</h3>
+        <p>Студия работает 24/7 по&nbsp;предварительной записи: утром до&nbsp;работы, вечером после школы или ночью.</p>
+      </div>
+      <div class="why-i rv">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><path d="M4 8h40v20c0 7-6 12-13 12H4z"/><path d="M4 28h27"/><circle cx="34" cy="16" r="3"/></svg>
+        <h3>Большая циклорама</h3>
+        <p>Бесшовный белый фон, на&nbsp;котором помещается и&nbsp;человек в&nbsp;полный рост, и&nbsp;целая группа.</p>
+      </div>
+      <div class="why-i rv">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><rect x="4" y="6" width="18" height="16"/><rect x="26" y="6" width="18" height="16"/><rect x="4" y="26" width="18" height="16"/><rect x="26" y="26" width="18" height="16"/><path d="M30 37l4-5 3 3 3-4"/></svg>
+        <h3>Много локаций</h3>
+        <p>Разные фотозоны и&nbsp;декорации, включая новогодние, — за&nbsp;одну съёмку получается несколько образов.</p>
+      </div>
+      <div class="why-i rv">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><path d="M24 4l4 10M24 4l-4 10"/><path d="M12 20h24l-4 8H16z"/><path d="M24 28v16M16 44h16"/><path d="M6 12l5 5M42 12l-5 5"/></svg>
+        <h3>Свет и&nbsp;техника</h3>
+        <p>Студийное освещение и&nbsp;оборудование уже на&nbsp;месте — приходите и&nbsp;снимайте.</p>
+      </div>
+    </div>
+
+    <div class="about">
+      <div class="about-img" data-cursor="Студия">
+        <img id="parImg" src="https://images.unsplash.com/photo-1647427854253-b92bb40c9330?auto=format&fit=crop&w=900&h=1000&q=75" width="900" height="1000" loading="lazy" alt="Фотостудия с ярким фоном, жёлтым стулом и осветительными приборами">
+      </div>
+      <div class="about-t">
+        <div class="kick mono">О студии</div>
+        <h3 class="rv">Второй этаж на&nbsp;Шоокум, 88/1</h3>
+        <p class="rv">Uma Photospace — фотостудия для&nbsp;семей, школ, компаний и&nbsp;всех, кому нужен красивый кадр. Здесь снимают семейные и&nbsp;праздничные истории, выпускные виньетки, портфолио и&nbsp;групповые фото.</p>
+        <p class="rv">Время подбираем под&nbsp;вас: студия открыта круглосуточно, нужно лишь заранее записаться.</p>
+        <div class="mono" style="margin-top:26px;color:#555">В отзывах 2GIS отмечают</div>
+        <ul class="quotes rv">
+          <li>много локаций и&nbsp;декораций</li>
+          <li>большая циклорама</li>
+          <li>хороший свет</li>
+          <li>просторно для&nbsp;компании</li>
+          <li>новогодние зоны</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nums" aria-label="Студия в цифрах">
+  <div class="wrap">
+    <div class="num"><b><span class="cnt" data-to="4.8" data-dec="1">4,8</span></b><span>рейтинг в&nbsp;2GIS</span></div>
+    <div class="num"><b><span class="cnt" data-to="239">239</span></b><span>оценок от&nbsp;клиентов</span></div>
+    <div class="num"><b><span class="cnt" id="daysN" data-to="7">7</span></b><span>дней в&nbsp;неделю, 24&nbsp;часа</span></div>
+    <div class="num"><b><span class="cnt" data-to="1">1</span></b><span>мин на&nbsp;заявку</span></div>
+  </div>
+</section>
+
+<section class="sec" id="steps">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">04 / Запись</div>
+        <h2 class="h2 rv">Три шага до&nbsp;кадра</h2>
+      </div>
+      <p class="rv">Никаких звонков в&nbsp;неудобное время — заявка уходит в&nbsp;WhatsApp, администратор отвечает и&nbsp;подтверждает.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="bar"></span><div class="step-n">01</div><h3>Выберите съёмку</h3><p>Семейная, класс, виньетки, портфолио, циклорама или тематическая зона.</p></div>
+      <div class="step rv"><span class="bar"></span><div class="step-n">02</div><h3>Укажите дату и&nbsp;состав</h3><p>Сколько будет людей и&nbsp;когда удобно — хоть в&nbsp;полночь.</p></div>
+      <div class="step rv"><span class="bar"></span><div class="step-n">03</div><h3>Получите подтверждение</h3><p>Администратор ответит в&nbsp;WhatsApp, подтвердит время и&nbsp;подскажет детали.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" aria-labelledby="briefH">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">05 / Бриф</div>
+        <h2 class="h2 rv" id="briefH">Соберите свою съёмку</h2>
+      </div>
+      <p class="rv">Три кадра — три решения: кто в&nbsp;кадре, какое настроение и&nbsp;зачем снимки. Бриф проявится на&nbsp;контактном листе и&nbsp;одним нажатием ляжет в&nbsp;заявку.</p>
+    </div>
+    <div class="bb">
+      <div class="bb-steps">
+        <div class="bb-g" role="group" aria-labelledby="bbL1" data-k="who">
+          <div class="bb-lg"><span class="bb-n" aria-hidden="true">01</span><h3 id="bbL1">Кто в&nbsp;кадре</h3><span class="mono bb-st">не&nbsp;выбрано</span></div>
+          <div class="bb-tiles">
+            <button class="bb-t" type="button" aria-pressed="false" data-v="я один"><span class="bb-t-top"><span class="mono">01A</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="20" cy="13" r="6"/><path d="M8 36c0-7 5-11 12-11s12 4 12 11"/></svg></span><b>Я один</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="пара"><span class="bb-t-top"><span class="mono">01B</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="13" cy="13" r="5"/><circle cx="27" cy="13" r="5"/><path d="M3 35c0-6 4-10 10-10s10 4 10 10M21 26.5c1.6-1 3.6-1.5 6-1.5 6 0 10 4 10 10"/></svg></span><b>Пара</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="семья"><span class="bb-t-top"><span class="mono">01C</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="11" r="4.5"/><circle cx="30" cy="11" r="4.5"/><circle cx="20" cy="21" r="3.5"/><path d="M3 32c0-6 3-10 7-10M37 32c0-6-3-10-7-10M13 37c0-5 3-8 7-8s7 3 7 8"/></svg></span><b>Семья</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="класс или группа"><span class="bb-t-top"><span class="mono">01D</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="8" cy="12" r="3.5"/><circle cx="20" cy="10" r="3.5"/><circle cx="32" cy="12" r="3.5"/><path d="M3 34v-8a5 5 0 0 1 10 0v8M15 34v-10a5 5 0 0 1 10 0v10M27 34v-8a5 5 0 0 1 10 0v8"/></svg></span><b>Класс или группа</b></button>
+          </div>
+        </div>
+        <div class="bb-g" role="group" aria-labelledby="bbL2" data-k="mood">
+          <div class="bb-lg"><span class="bb-n" aria-hidden="true">02</span><h3 id="bbL2">Настроение</h3><span class="mono bb-st">не&nbsp;выбрано</span></div>
+          <div class="bb-tiles">
+            <button class="bb-t" type="button" aria-pressed="false" data-v="светлая циклорама"><span class="bb-t-top"><span class="mono">02A</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 4v20a10 10 0 0 0 10 10h21"/><path d="M27 5l7 7M30 4l-6 6 6 6 6-6z"/></svg></span><b>Светлая циклорама</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="уютная фотозона"><span class="bb-t-top"><span class="mono">02B</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 21v-7a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v7"/><path d="M5 19h30v11H5zM9 30v5M31 30v5"/></svg></span><b>Уютная фотозона</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="праздничные декорации"><span class="bb-t-top"><span class="mono">02C</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 4l4.2 8.6 9.3 1.3-6.8 6.5 1.7 9.3L20 25.3l-8.4 4.4 1.7-9.3-6.8-6.5 9.3-1.3z"/><path d="M8 36h24"/></svg></span><b>Праздничные декорации</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="деловой портрет"><span class="bb-t-top"><span class="mono">02D</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 4h10l-2.5 6L26 29l-6 7-6-7 3.5-19z"/></svg></span><b>Деловой портрет</b></button>
+          </div>
+        </div>
+        <div class="bb-g" role="group" aria-labelledby="bbL3" data-k="need">
+          <div class="bb-lg"><span class="bb-n" aria-hidden="true">03</span><h3 id="bbL3">Что нужно</h3><span class="mono bb-st">не&nbsp;выбрано</span></div>
+          <div class="bb-tiles">
+            <button class="bb-t" type="button" aria-pressed="false" data-v="фото для себя"><span class="bb-t-top"><span class="mono">03A</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 34S5 25.5 5 15a7.5 7.5 0 0 1 15-2.5A7.5 7.5 0 0 1 35 15c0 10.5-15 19-15 19z"/></svg></span><b>Фото для себя</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="портфолио"><span class="bb-t-top"><span class="mono">03B</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="4" y="12" width="32" height="22"/><path d="M14 12V7h12v5M4 22h32"/></svg></span><b>Портфолио</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="виньетка"><span class="bb-t-top"><span class="mono">03C</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="7" y="4" width="26" height="32"/><circle cx="20" cy="15" r="5"/><path d="M11 32c0-5 4-8 9-8s9 3 9 8"/></svg></span><b>Виньетка</b></button>
+            <button class="bb-t" type="button" aria-pressed="false" data-v="подарок"><span class="bb-t-top"><span class="mono">03D</span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 17h28v18H6zM3 11h34v6H3zM20 11v24"/><path d="M20 11c-2-5-9-6-9-2 0 2 3 2 9 2zM20 11c2-5 9-6 9-2 0 2-3 2-9 2z"/></svg></span><b>Подарок</b></button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sheet" aria-label="Ваш бриф">
+        <div class="sheet-top mono"><span>Бриф · Uma 400</span><span id="shCnt">0/3 кадра</span></div>
+        <ol class="strip">
+          <li class="fr" data-f="who"><span class="fr-no mono">01</span><span class="fr-k mono">Кто в кадре</span><span class="fr-v">Кадр не снят</span><span class="fr-ic" aria-hidden="true"></span></li>
+          <li class="fr" data-f="mood"><span class="fr-no mono">02</span><span class="fr-k mono">Настроение</span><span class="fr-v">Кадр не снят</span><span class="fr-ic" aria-hidden="true"></span></li>
+          <li class="fr" data-f="need"><span class="fr-no mono">03</span><span class="fr-k mono">Что нужно</span><span class="fr-v">Кадр не снят</span><span class="fr-ic" aria-hidden="true"></span></li>
+        </ol>
+        <div class="sheet-out" aria-live="polite">
+          <span class="mono">Подходящий формат</span>
+          <b id="shSvc">Соберите три кадра</b>
+          <p id="shWhy">Формат подберётся из&nbsp;съёмок студии, детали уточнит администратор.</p>
+        </div>
+        <button class="btn btn-acid" id="shGo" type="button">Перенести в&nbsp;заявку <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+        <p class="sheet-msg" id="shMsg" role="status"></p>
+        <button class="sheet-reset" id="shReset" type="button">Сбросить бриф</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="book">
+  <div class="wrap book-g">
+    <div class="book-side">
+      <div class="kick mono">06 / Бронь</div>
+      <h2 class="h2 rv">Забронировать съёмку</h2>
+      <p class="rv">Заполните форму — она откроет WhatsApp с&nbsp;готовым сообщением. Останется нажать «Отправить».</p>
+      <ul class="rv">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Студия открыта 24/7 по&nbsp;записи</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Ответ в&nbsp;WhatsApp</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.4" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Стоимость уточнит администратор</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div class="f full">
+        <label for="fName">Ваше имя</label>
+        <input id="fName" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Например, Айгерим" required>
+      </div>
+      <div class="f full" id="svcWrap">
+        <label for="fSvc">Тип съёмки</label>
+        <select id="fSvc" name="svc">
+          <option>Семейная фотосессия</option>
+          <option>Школьная / групповая фотосессия</option>
+          <option>Виньетки</option>
+          <option>Портфолио-съёмка</option>
+          <option>Съёмка на циклораме</option>
+          <option>Тематическая фотозона / Новый год</option>
+          <option>Пока не знаю, нужна консультация</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="fPpl">Сколько людей</label>
+        <select id="fPpl" name="people">
+          <option value="">Выберите</option>
+          <option>1 человек</option>
+          <option>2 человека</option>
+          <option>3–5 человек</option>
+          <option>6–10 человек</option>
+          <option>11–20 человек</option>
+          <option>Больше 20 (класс, коллектив)</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="fDate">Дата</label>
+        <input id="fDate" name="date" type="date">
+      </div>
+      <div class="f">
+        <label for="fTime">Время</label>
+        <input id="fTime" name="time" type="time" step="900">
+      </div>
+      <div class="f">
+        <label for="fPhone">Телефон (необязательно)</label>
+        <input id="fPhone" name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="+996">
+      </div>
+      <div class="f full">
+        <label for="fCom">Комментарий</label>
+        <textarea id="fCom" name="comment" maxlength="600" placeholder="Образ, пожелания по фону или декорациям, нужен ли фотограф"></textarea>
+      </div>
+      <button class="btn btn-ink" type="submit"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2z"/></svg>Отправить в&nbsp;WhatsApp</button>
+      <p class="f-note">Нажимая кнопку, вы&nbsp;откроете чат со&nbsp;студией. Данные никуда больше не&nbsp;отправляются.</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div>
+      <div class="kick mono">07 / Вопросы</div>
+      <h2 class="h2 rv">Частые вопросы</h2>
+    </div>
+    <div class="faq-l">
+      <details>
+        <summary>Можно прийти поздно вечером или ночью?<i></i></summary>
+        <p>Да. Студия работает круглосуточно, но&nbsp;только по&nbsp;предварительной записи. Напишите заранее — администратор подтвердит свободное время.</p>
+      </details>
+      <details>
+        <summary>Поместится ли весь класс?<i></i></summary>
+        <p>В отзывах отмечают, что помещение просторное и&nbsp;подходит для&nbsp;большой компании. Точное количество людей для&nbsp;вашего формата уточнит администратор — укажите его в&nbsp;заявке.</p>
+      </details>
+      <details>
+        <summary>Сколько стоит съёмка?<i></i></summary>
+        <p>Стоимость зависит от&nbsp;формата, количества людей и&nbsp;длительности. Актуальные цены уточнит администратор в&nbsp;WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Есть ли у&nbsp;студии свои фотографы?<i></i></summary>
+        <p>Да, в&nbsp;отзывах клиенты хвалят фотографов студии. Кто свободен на&nbsp;вашу дату и&nbsp;можно ли прийти со&nbsp;своим фотографом — уточнит администратор.</p>
+      </details>
+      <details>
+        <summary>Какие сейчас стоят декорации?<i></i></summary>
+        <p>В студии есть тематические фотозоны, в&nbsp;том числе новогодние. Какие декорации собраны на&nbsp;ваши даты, подскажет администратор, а&nbsp;свежие фото смотрите в&nbsp;Instagram.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contacts">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <div class="kick mono">08 / Контакты</div>
+        <h2 class="h2 rv">Как нас найти</h2>
+      </div>
+      <p class="rv">Ул. Шоокум, 88/1, второй этаж. Перед визитом напишите в&nbsp;WhatsApp — так вас точно встретят.</p>
+    </div>
+    <div class="ct">
+      <div class="ct-l">
+        <div class="ct-row"><span class="mono">Адрес</span><span>Бишкек, ул. Шоокум, 88/1 (2 этаж)</span></div>
+        <div class="ct-row"><span class="mono">Телефон</span><a href="tel:+996776123451">+996 776 123 451</a></div>
+        <div class="ct-row"><span class="mono">WhatsApp</span><a href="https://wa.me/996776123451" target="_blank" rel="noopener">Написать в&nbsp;чат</a></div>
+        <div class="ct-row"><span class="mono">Instagram</span><a href="https://instagram.com/uma_photospace" target="_blank" rel="noopener">@uma_photospace</a></div>
+        <table class="hours" aria-label="Режим работы">
+          <tbody id="hoursT"></tbody>
+        </table>
+        <div class="ct-btns">
+          <a class="btn btn-acid" href="https://www.google.com/maps/search/?api=1&query=42.849929,74.63496" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Построить маршрут</a>
+          <a class="btn" href="tel:+996776123451"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>Позвонить</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=42.849929,74.63496&z=16&hl=ru&output=embed" loading="lazy" title="Uma Photospace на карте" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <p class="ftr-big">Uma<br><span>Photo</span>space</p>
+    <div class="ftr-g">
+      <div><p>Фотостудия в&nbsp;Бишкеке.</p><p>Семья, класс, виньетки, портфолио, циклорама. Круглосуточно по&nbsp;записи.</p></div>
+      <div><p>ул. Шоокум, 88/1 (2 этаж)</p><p><a href="tel:+996776123451">+996 776 123 451</a></p></div>
+      <div><p><a href="https://wa.me/996776123451" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="https://instagram.com/uma_photospace" target="_blank" rel="noopener">Instagram @uma_photospace</a></p></div>
+    </div>
+    <div class="ftr-b">
+      <span>© <span id="yr">2026</span> Uma Photospace</span>
+      <span>Сайт сделал <b>Yusufix</b> · Демо-концепт · Фото: Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fwa" id="fwa" href="https://wa.me/996776123451" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<div class="cur" id="cur" aria-hidden="true"><div class="cur-in" id="curIn">Смотреть</div></div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var WA = "996776123451";
+
+  /* shutter intro */
+  var sh = document.getElementById("shutter");
+  function ready(){ root.classList.add("ready"); }
+  if (RM || !sh){ ready(); if(sh) sh.remove(); }
+  else {
+    setTimeout(function(){ sh.classList.add("open"); }, 280);
+    setTimeout(function(){ ready(); sh.classList.add("gone"); }, 950);
+    setTimeout(function(){ sh.remove(); }, 1500);
+  }
+
+
+  /* burger */
+  var burger = document.getElementById("burger"), mnav = document.getElementById("mnav"), hdr = document.getElementById("hdr");
+  function setHH(){ root.style.setProperty("--hh", hdr.getBoundingClientRect().bottom + "px"); }
+  function closeMenu(){ document.body.classList.remove("menu-open"); burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Открыть меню"); }
+  burger.addEventListener("click", function(){
+    setHH();
+    var o = document.body.classList.toggle("menu-open");
+    burger.setAttribute("aria-expanded", o ? "true" : "false");
+    burger.setAttribute("aria-label", o ? "Закрыть меню" : "Открыть меню");
+  });
+  mnav.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+  window.addEventListener("resize", function(){ if (window.innerWidth > 1100) closeMenu(); });
+
+  /* hours: around the clock every day */
+  var H = [[0,1440],[0,1440],[0,1440],[0,1440],[0,1440],[0,1440],[0,1440]];
+  var DN = ["Понедельник","Вторник","Среда","Четверг","Пятница","Суббота","Воскресенье"];
+  function nowBishkek(){
+    var p = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Bishkek",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+    var g = function(t){ return p.find(function(x){ return x.type===t; }).value; };
+    return {d:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(g("weekday")), m:+g("hour")*60 + +g("minute")};
+  }
+  function fmt(m){ var h=Math.floor(m/60)%24, mm=m%60; return (h<10?"0":"")+h+":"+(mm<10?"0":"")+mm; }
+  function dayTxt(h){ if(!h) return "Выходной"; if(h[0]===0 && h[1]===1440) return "Круглосуточно"; return fmt(h[0])+" – "+fmt(h[1]); }
+  var tb = document.getElementById("hoursT");
+  function renderHours(d){
+    tb.innerHTML = "";
+    for (var i=0;i<7;i++){
+      var tr = document.createElement("tr"); if (i===d) tr.className = "today";
+      tr.innerHTML = "<td>"+DN[i]+(i===d?" · сегодня":"")+"</td><td>"+dayTxt(H[i])+"</td>";
+      tb.appendChild(tr);
+    }
+  }
+  function status(){
+    var n = nowBishkek(), h = H[n.d], open = h && n.m>=h[0] && n.m<h[1];
+    var dot = document.getElementById("stDot"), tx = document.getElementById("stTxt");
+    if (open){
+      dot.classList.remove("off");
+      tx.textContent = (h[0]===0 && h[1]===1440) ? "Сейчас открыто · 24/7 по записи" : "Сейчас открыто до " + fmt(h[1]);
+    } else {
+      dot.classList.add("off");
+      var k, nd = null;
+      for (k=0;k<8;k++){ var dd=(n.d+k)%7; if (H[dd] && (k>0 || n.m<H[dd][0])){ nd={k:k,o:H[dd][0]}; break; } }
+      tx.textContent = "Сейчас закрыто" + (nd ? " · откроемся " + (nd.k===0?"сегодня":nd.k===1?"завтра":"в "+DN[(n.d+nd.k)%7].toLowerCase()) + " в " + fmt(nd.o) : "");
+    }
+    renderHours(n.d);
+  }
+  status(); setInterval(status, 60000);
+  var openDays = H.filter(Boolean).length;
+  var dn = document.getElementById("daysN"); dn.setAttribute("data-to", openDays); dn.textContent = openDays;
+
+  /* reveal */
+  var rv = document.querySelectorAll(".rv");
+  if ("IntersectionObserver" in window && !RM){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    rv.forEach(function(el){ io.observe(el); });
+  } else { rv.forEach(function(el){ el.classList.add("in"); }); }
+
+  /* counters */
+  var cnts = document.querySelectorAll(".cnt");
+  function runCount(el){
+    var to = parseFloat(el.getAttribute("data-to")), dec = +el.getAttribute("data-dec") || 0, t0 = null, dur = 1600;
+    function step(t){
+      if (!t0) t0 = t;
+      var k = Math.min(1,(t-t0)/dur), e = 1 - Math.pow(1-k,4), v = to*e;
+      el.textContent = dec ? v.toFixed(dec).replace(".",",") : Math.round(v);
+      if (k<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ("IntersectionObserver" in window && !RM){
+    var co = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ runCount(e.target); co.unobserve(e.target); } });
+    }, {threshold:.6});
+    cnts.forEach(function(c){ co.observe(c); });
+  }
+
+  /* cursor-follow label */
+  var cur = document.getElementById("cur"), curIn = document.getElementById("curIn");
+  if (window.matchMedia("(hover:hover) and (pointer:fine)").matches && !RM){
+    var x=0,y=0,cx=0,cy=0,raf=null;
+    function loop(){ cx += (x-cx)*.22; cy += (y-cy)*.22; cur.style.transform = "translate3d("+cx+"px,"+cy+"px,0)"; raf = (Math.abs(x-cx)>.3||Math.abs(y-cy)>.3) ? requestAnimationFrame(loop) : null; }
+    document.addEventListener("mousemove", function(e){ x=e.clientX; y=e.clientY; if(!raf) raf=requestAnimationFrame(loop); }, {passive:true});
+    document.querySelectorAll("[data-cursor]").forEach(function(el){
+      el.addEventListener("mouseenter", function(){ curIn.textContent = el.getAttribute("data-cursor"); cur.classList.add("on"); });
+      el.addEventListener("mouseleave", function(){ cur.classList.remove("on"); });
+      el.querySelectorAll("a,button").forEach(function(b){
+        b.addEventListener("mouseenter", function(){ cur.classList.remove("on"); });
+        b.addEventListener("mouseleave", function(){ cur.classList.add("on"); });
+      });
+    });
+  }
+
+  /* parallax about image */
+  var pi = document.getElementById("parImg");
+  if (pi && !RM){
+    var tick = false;
+    function par(){
+      var r = pi.parentNode.getBoundingClientRect(), vh = window.innerHeight;
+      if (r.bottom > 0 && r.top < vh){ var p = (r.top + r.height/2 - vh/2) / vh; pi.style.transform = "translate3d(0," + (-8 + p*-10).toFixed(2) + "%,0)"; }
+      tick = false;
+    }
+    window.addEventListener("scroll", function(){ if(!tick){ tick = true; requestAnimationFrame(par); } }, {passive:true});
+    par();
+  }
+
+  /* service pick */
+  var form = document.getElementById("form"), sel = document.getElementById("fSvc"), wrap = document.getElementById("svcWrap");
+  document.querySelectorAll(".pick").forEach(function(b){
+    b.addEventListener("click", function(){
+      sel.value = b.getAttribute("data-svc");
+      document.getElementById("book").scrollIntoView({behavior: RM ? "auto" : "smooth", block:"start"});
+      wrap.classList.add("flash"); setTimeout(function(){ wrap.classList.remove("flash"); }, 1200);
+      setTimeout(function(){ document.getElementById("fName").focus({preventScroll:true}); }, 700);
+    });
+  });
+
+  /* brief builder */
+  (function(){
+    var groups = document.querySelectorAll("#brief .bb-g");
+    if (!groups.length) return;
+    var KEYS = ["who","mood","need"], NAMES = {who:"кто в кадре", mood:"настроение", need:"что нужно"};
+    var st = {who:null, mood:null, need:null}, icons = {}, autoPpl = "";
+    var shSvc = document.getElementById("shSvc"), shWhy = document.getElementById("shWhy"), shMsg = document.getElementById("shMsg"), shCnt = document.getElementById("shCnt");
+    var WHY = {
+      "Виньетки": "Выпускные портреты для альбома: ровный свет и аккуратный фон.",
+      "Портфолио-съёмка": "Чистый фон и студийный свет, которые работают на вас.",
+      "Школьная / групповая фотосессия": "Просторный зал, где большая компания не толпится у стены.",
+      "Семейная фотосессия": "Все вместе в одном кадре, места хватит на большую семью.",
+      "Съёмка на циклораме": "Белая циклорама без углов и швов: полный рост, движение, группы.",
+      "Тематическая фотозона / Новый год": "Декорации под настроение и сезон, какие стоят на ваши даты, подскажет администратор."
+    };
+    function service(){
+      if (st.need === "виньетка") return "Виньетки";
+      if (st.need === "портфолио") return "Портфолио-съёмка";
+      if (st.who === "класс или группа") return "Школьная / групповая фотосессия";
+      if (st.who === "семья") return "Семейная фотосессия";
+      if (st.mood === "светлая циклорама") return "Съёмка на циклораме";
+      if (st.mood === "уютная фотозона" || st.mood === "праздничные декорации") return "Тематическая фотозона / Новый год";
+      if (st.mood === "деловой портрет") return "Портфолио-съёмка";
+      return "";
+    }
+    function cap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+    function render(changed){
+      var n = 0;
+      KEYS.forEach(function(k){
+        var fr = document.querySelector('#brief .fr[data-f="' + k + '"]'), v = fr.querySelector(".fr-v"), ic = fr.querySelector(".fr-ic");
+        var g = document.querySelector('#brief .bb-g[data-k="' + k + '"]');
+        g.classList.toggle("done", !!st[k]);
+        g.querySelector(".bb-st").textContent = st[k] ? "кадр снят" : "не выбрано";
+        while (ic.firstChild) ic.removeChild(ic.firstChild);
+        if (st[k]){
+          n++;
+          fr.classList.add("on");
+          v.textContent = cap(st[k]);
+          if (icons[k]) ic.appendChild(icons[k].cloneNode(true));
+          if (k === changed){ fr.classList.remove("shot"); void fr.offsetWidth; fr.classList.add("shot"); }
+        } else {
+          fr.classList.remove("on","shot");
+          v.textContent = "Кадр не снят";
+        }
+      });
+      shCnt.textContent = n + "/3 кадра";
+      var s = service();
+      if (n === 3){ shSvc.textContent = s; shWhy.textContent = WHY[s] || ""; }
+      else if (s){ shSvc.textContent = s + " (предварительно)"; shWhy.textContent = "Осталось кадров: " + (3 - n) + "."; }
+      else { shSvc.textContent = "Соберите три кадра"; shWhy.textContent = "Формат подберётся из съёмок студии, детали уточнит администратор."; }
+    }
+    groups.forEach(function(g){
+      var k = g.getAttribute("data-k");
+      g.querySelectorAll(".bb-t").forEach(function(b){
+        b.addEventListener("click", function(){
+          var v = b.getAttribute("data-v"), on = st[k] !== v;
+          g.querySelectorAll(".bb-t").forEach(function(o){ o.setAttribute("aria-pressed", "false"); });
+          if (on){ b.setAttribute("aria-pressed", "true"); st[k] = v; icons[k] = b.querySelector("svg"); }
+          else { st[k] = null; icons[k] = null; }
+          shMsg.textContent = "";
+          render(k);
+        });
+      });
+    });
+    document.getElementById("shReset").addEventListener("click", function(){
+      KEYS.forEach(function(k){ st[k] = null; icons[k] = null; });
+      document.querySelectorAll("#brief .bb-t").forEach(function(o){ o.setAttribute("aria-pressed", "false"); });
+      render();
+      shMsg.textContent = "Бриф очищен. Начните с первого кадра.";
+    });
+    document.getElementById("shGo").addEventListener("click", function(){
+      var miss = KEYS.filter(function(k){ return !st[k]; });
+      if (miss.length){
+        shMsg.textContent = "Не хватает кадра: " + miss.map(function(k){ return NAMES[k]; }).join(", ") + ".";
+        var g = document.querySelector('#brief .bb-g[data-k="' + miss[0] + '"]');
+        g.scrollIntoView({behavior: RM ? "auto" : "smooth", block:"center"});
+        g.querySelector(".bb-t").focus({preventScroll:true});
+        return;
+      }
+      var s = service();
+      sel.value = s;
+      var ppl = document.getElementById("fPpl");
+      var pv = st.who === "я один" ? "1 человек" : st.who === "пара" ? "2 человека" : "";
+      if (pv){ ppl.value = pv; autoPpl = pv; }
+      else if (autoPpl && ppl.value === autoPpl){ ppl.value = ""; autoPpl = ""; }
+      var line = "Бриф: в кадре — " + st.who + "; настроение — " + st.mood + "; нужно — " + st.need + ".";
+      var com = document.getElementById("fCom");
+      var rest = com.value.split("\n").filter(function(l){ return l.indexOf("Бриф:") !== 0; }).join("\n").trim();
+      com.value = (line + (rest ? "\n" + rest : "")).slice(0, 600);
+      shMsg.textContent = "Готово: бриф в заявке, формат «" + s + "» выбран.";
+      document.getElementById("book").scrollIntoView({behavior: RM ? "auto" : "smooth", block:"start"});
+      wrap.classList.add("flash"); setTimeout(function(){ wrap.classList.remove("flash"); }, 1200);
+      setTimeout(function(){ document.getElementById("fName").focus({preventScroll:true}); }, 700);
+    });
+    render();
+  })();
+
+  /* min date */
+  var fd = document.getElementById("fDate");
+  try { var t = new Date(); fd.min = t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0"); } catch(e){}
+
+  /* submit */
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = new FormData(form), name = (f.get("name")||"").trim();
+    if (!name){ var n = document.getElementById("fName"); n.focus(); n.setAttribute("aria-invalid","true"); n.placeholder = "Пожалуйста, укажите имя"; return; }
+    var dt = f.get("date"), dstr = "";
+    if (dt){ var p = dt.split("-"); dstr = p[2]+"."+p[1]+"."+p[0]; }
+    var when = [dstr, f.get("time")].filter(Boolean).join(", ");
+    var lines = [
+      "Здравствуйте! Хочу забронировать съёмку (Uma Photospace).",
+      "Имя: " + name,
+      "Тип съёмки: " + f.get("svc"),
+      f.get("people") ? "Количество людей: " + f.get("people") : "",
+      when ? "Дата и время: " + when : "",
+      (f.get("phone")||"").trim() ? "Телефон: " + (f.get("phone")||"").trim() : "",
+      (f.get("comment")||"").trim() ? "Комментарий: " + (f.get("comment")||"").trim() : ""
+    ].filter(Boolean);
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  });
+
+  /* floating WA hides while form visible */
+  var fwa = document.getElementById("fwa");
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ fwa.classList.toggle("hide", e.isIntersecting); }); }, {threshold:.15}).observe(form);
+  }
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  setHH();
+})();
+</script>
+<script>
+/* smooth in-page anchors (JS instead of CSS scroll-behavior so programmatic scrolling stays instant) */
+document.addEventListener("click", function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  var id = a.getAttribute("href");
+  if (id.length < 2) return;
+  var t = document.getElementById(decodeURIComponent(id.slice(1)));
+  if (!t) return;
+  e.preventDefault();
+  t.scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+  if (history.pushState) history.pushState(null, "", id);
+});
+</script>
+</body>
+</html>
